@@ -1,4 +1,4 @@
-﻿namespace WeatherStation.Interfaces
+﻿namespace WeatherStation.Aggregation.Interfaces
 {
   /// <summary>
   /// Defines the contract for a weather aggregator that collects and calculates statistics for temperature measurements.

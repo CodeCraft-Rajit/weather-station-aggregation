@@ -1,6 +1,6 @@
-﻿using WeatherStation.Interfaces;
+﻿using WeatherStation.Aggregation.Interfaces;
 
-namespace WeatherStation
+namespace WeatherStation.Aggregation
 {
   /// <summary>
   /// Maintains the state of a single aggregation request.

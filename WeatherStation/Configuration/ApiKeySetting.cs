@@ -3,7 +3,7 @@
   /// <summary>
   /// Represents the configuration setting for the API key used for security authentication.
   /// </summary>
-  public class ApiKeySetting
+  public sealed class ApiKeySetting
   {
     /// <summary>
     /// Gets or sets the API key value.

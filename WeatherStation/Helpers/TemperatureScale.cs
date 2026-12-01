@@ -1,4 +1,4 @@
-﻿namespace WeatherStation.Display
+﻿namespace WeatherStation.Helpers
 {
   /// <summary>
   /// Provides utility methods for converting temperatures between decimal degrees and tenths of a degree.

@@ -1,4 +1,4 @@
-﻿namespace WeatherStation.Display
+﻿namespace WeatherStation.Aggregation
 {
   /// <summary>
   /// Represents the aggregated temperature statistics for a specific weather station.

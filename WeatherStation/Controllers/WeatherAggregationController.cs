@@ -6,8 +6,8 @@ using System.IO.Pipelines;
 using System.Text;
 using System.Text.Encodings.Web;
 using System.Text.Json;
-using WeatherStation.Display;
-using WeatherStation.Interfaces;
+using WeatherStation.Aggregation;
+using WeatherStation.Helpers;
 
 namespace WeatherStation.Controllers
 {

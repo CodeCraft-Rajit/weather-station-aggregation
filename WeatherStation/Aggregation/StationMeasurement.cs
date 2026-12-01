@@ -1,4 +1,4 @@
-﻿namespace WeatherStation
+﻿namespace WeatherStation.Aggregation
 {
   /// <summary>
   /// Represents a temperature measurement from a specific weather station.

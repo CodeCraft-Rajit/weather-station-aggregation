@@ -8,7 +8,7 @@ namespace WeatherStation.Security
   /// <summary>
   /// Middleware that validates requests based on a provided API key in the request headers.
   /// </summary>
-  public class ApiKeyMiddleware
+  public sealed class ApiKeyMiddleware
   {
     /// <summary>
     /// The next middleware in the request pipeline.

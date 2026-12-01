@@ -1,12 +1,12 @@
 ﻿using System;
-using WeatherStation.Interfaces;
+using WeatherStation.Aggregation.Interfaces;
 
-namespace WeatherStation
+namespace WeatherStation.Aggregation
 {
   /// <summary>
   /// Implements the <see cref="IWeatherAggregator"/> interface to track and calculate statistics for weather measurements.
   /// </summary>
-  public class WeatherAggregator: IWeatherAggregator
+  public sealed class WeatherAggregator: IWeatherAggregator
   {
     /// <summary>
     /// The sum of all temperature measurements added to the aggregator.
